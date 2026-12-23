@@ -1,19 +1,19 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: exemple-ARGO
+  name: exemple-argo-deployment
 spec:
   replicas: 2
   selector:
     matchLabels:
-      app: exemple-ARGO
+      app: exemple-argo
   template:
     metadata:
       labels:
-        app: exemple-ARGO
+        app: exemple-argo
     spec:
       containers:
-      - name: exemple-ARGO
+      - name: exemple-argo-container
         image: nginx:latest
         resources:
           limits:

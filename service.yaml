@@ -1,7 +1,7 @@
 apiVersion: v1
 kind: Service
 metadata:
-  name: exemple-ARGO-service
+  name: exemple-argo-service
 spec:
   selector:
     app: exemple-ARGO
