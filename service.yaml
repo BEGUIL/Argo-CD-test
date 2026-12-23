@@ -4,7 +4,7 @@ metadata:
   name: exemple-argo-service
 spec:
   selector:
-    app: exemple-ARGO
+    app: exemple-argo
   ports:
   - port: 80
     targetPort: 80
